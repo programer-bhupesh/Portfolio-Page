@@ -343,36 +343,6 @@ footer {
   transform: translateY(0);
 }
 
-/* ==============================
-   Responsive
-============================== */
-/* @media (max-width: 768px) {
-  .hamburger {
-    display: flex;
-  }
-
-  .nav-links {
-    position: absolute;
-    top: 70px;
-    left: -100%;
-    flex-direction: column;
-    width: 100%;
-    background: rgba(20, 25, 40, 0.95);
-    padding: 1rem 0;
-    transition: var(--transition);
-  }
-
-  #nav-toggle:checked~.nav-links {
-    left: 0;
-  }
-} */
-
-/* ==============================
-   Responsive Navbar Enhancements
-============================== */
-/* ==============================
-   Responsive Navbar Enhancements (Pro Version)
-============================== */
 
 @media (max-width: 768px) {
 
